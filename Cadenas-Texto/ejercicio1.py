@@ -15,9 +15,8 @@ Crear un programa, que tenga una variable con la cadena “Te quiero solo como a
 '''
 phrase = "Te quiero solo como amigo"
 
-print(phrase[0:2])
+print(phrase[:2])
 print(phrase[-3:])
-print(phrase[0:2])
 print(phrase[0::2])
 print(phrase[::-1])
 print(phrase, phrase[::-1])
